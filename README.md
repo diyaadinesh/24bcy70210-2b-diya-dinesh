@@ -1,1 +1,107 @@
-# 24bcy70210-2b-diya-dinesh
+📌 Project Overview
+
+This project is a web application developed using Next.js with TypeScript.
+It follows the App Router structure and demonstrates modern frontend development practices including component-based architecture, global styling, and optimized asset handling.
+
+The project is suitable for academic submission and showcases skills in:
+
+React & Next.js
+
+TypeScript
+
+Web application structure
+
+Frontend tooling
+
+🛠️ Technologies Used
+
+Next.js (App Router)
+
+React
+
+TypeScript
+
+Node.js
+
+PostCSS
+
+ESLint
+
+📂 Project Structure
+24BCY70191-2b-Uday-Singh-main/
+│
+├── app/
+│   ├── layout.tsx        # Root layout component
+│   ├── page.tsx          # Main page
+│   ├── globals.css       # Global styles
+│   └── favicon.ico
+│
+├── public/
+│   ├── next.svg
+│   ├── vercel.svg
+│   └── other assets
+│
+├── package.json          # Project dependencies
+├── tsconfig.json         # TypeScript configuration
+├── next.config.ts        # Next.js configuration
+├── eslint.config.mjs     # ESLint rules
+└── README.md
+
+⚙️ Installation & Setup
+1️⃣ Prerequisites
+
+Make sure you have installed:
+
+Node.js (v18 or above)
+
+npm
+
+Check versions:
+
+node -v
+npm -v
+
+2️⃣ Install Dependencies
+npm install
+
+3️⃣ Run the Development Server
+npm run dev
+
+4️⃣ Open in Browser
+http://localhost:3000
+
+🚀 Features
+
+Modern Next.js App Router
+
+Type-safe development using TypeScript
+
+Clean and modular file structure
+
+Optimized static assets
+
+Ready for deployment on Vercel
+
+🎯 Learning Outcomes
+
+Understanding of Next.js project structure
+
+Hands-on experience with TypeScript in React
+
+Knowledge of frontend build tools and configuration
+
+Practical implementation of a web application
+
+📸 Screenshots (Optional)
+
+(Add screenshots here if required for submission)
+
+👤 Author
+
+Uday Singh
+Roll No: 24BCY70191
+Section: 2B
+
+📄 License
+
+This project is created for educational purposes only.
